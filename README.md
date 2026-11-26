@@ -1,5 +1,15 @@
 # claude-blender — puente con la sesión viva de Blender
 
+**Let an AI coding agent inspect and edit a live Blender session.** A Blender add-on runs a local
+server inside the open session and a small CLI sends it Python, so changes appear in the GUI you are
+looking at and can be undone with Ctrl+Z.
+
+![Blender](https://img.shields.io/badge/Blender-add--on-E87D0D?logo=blender&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-green)
+
+---
+
 Add-on + cliente de línea de comandos para que un agente (Claude Code) pueda
 **inspeccionar y modificar la sesión GUI de Blender que ya tienes abierta**, en
 vez de trabajar a ciegas sobre archivos `.blend`.
